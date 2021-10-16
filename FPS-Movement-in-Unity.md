@@ -5,7 +5,7 @@ Ground checking, Gravity, Jumping, Drag, In-air movement, handling slopes, handl
 
 > Character Controller Component 
 
-Good in movement, handling steps, handling slopes, does not get stuck on walls, easy to make snappy
+Good in movement, ground checking, handling steps, handling slopes, does not get stuck on walls, easy to make snappy
 
 > Rigid Body Component
 
